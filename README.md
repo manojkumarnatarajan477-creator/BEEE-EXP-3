@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name: MANOJ KUMAR N** | | **Reg. No.: 212225230168** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | | **Batch / Section:26OD2200** | |
 
 ---
 
@@ -47,7 +47,7 @@ To control the status of the given lamp by using two-way switches.
 ## A. DIRECT CONNECTION
 
 ### Circuit diagram
-<img width="927" height="545" alt="image" src="https://github.com/user-attachments/assets/f7ccd5d4-b99c-4d1e-b019-15a591881890" />
+<img width="1152" height="737" alt="image" src="https://github.com/user-attachments/assets/609b4b56-4850-4e95-b976-677700d84e45" />
 
 
 **Figure 1:** Staircase wiring – direct connection
@@ -67,7 +67,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-<img width="916" height="517" alt="image" src="https://github.com/user-attachments/assets/5f16f5b9-5905-40db-a367-4244fb78c86f" />
+<img width="1198" height="635" alt="image" src="https://github.com/user-attachments/assets/4a34be67-17b6-4d8f-b3f2-a55682366ee0" />
 
 
 **Figure 2:** Staircase wiring – cross connection
